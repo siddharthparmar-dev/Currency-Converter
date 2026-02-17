@@ -2,13 +2,13 @@
 
 A modern and responsive **Currency Converter Web Application** built
 using **React.js** that fetches real-time exchange rates and allows
-users to convert between **192 global currencies** instantly.
+users to convert between **200+ global currencies** instantly.
 
 ------------------------------------------------------------------------
 
 ## 🚀 Features
 
--   🌍 Supports 192 currencies worldwide
+-   🌍 Supports 200+ currencies worldwide
 -   🔄 Real-time exchange rates
 -   ⚡ Fast and responsive UI
 -   🔁 Swap currency functionality
