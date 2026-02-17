@@ -8,11 +8,11 @@ users to convert between **192 global currencies** instantly.
 
 ## 🚀 Features
 
--   🌍 Supports 192 currencies worldwide\
--   🔄 Real-time exchange rates\
--   ⚡ Fast and responsive UI\
--   🔁 Swap currency functionality\
--   📱 Fully responsive design\
+-   🌍 Supports 192 currencies worldwide
+-   🔄 Real-time exchange rates
+-   ⚡ Fast and responsive UI
+-   🔁 Swap currency functionality
+-   📱 Fully responsive design
 -   🎯 Clean and user-friendly interface
 
 ------------------------------------------------------------------------
@@ -46,7 +46,7 @@ API provides:
 
 ### 1️⃣ Clone the repository
 
-git clone https://github.com/yourusername/currency-converter-react.git
+git clone https://github.com/yourusername/currency-converter.git
 
 ### 2️⃣ Navigate into project directory
 
